@@ -1,0 +1,99 @@
+@import "tailwindcss";
+
+@theme {
+  --color-asphalt: #15171A;
+  --color-abyss: #101214;
+  --color-amber-headlight: #F2B15B;
+  --color-sahyadri: #1E2B28;
+  --color-terracotta: #A8553A;
+  --color-ladakh: #1B2338;
+  --color-paper: #F4EDE1;
+  --color-paper-soft: #ECE3D3;
+  --color-ink: #1C1917;
+  --color-ink-muted: #575049;
+
+  --font-serif-en: "Lora", Georgia, "Times New Roman", serif;
+  --font-serif-dev: "Noto Serif Devanagari", "Kohinoor Devanagari", "Mangal", serif;
+  --font-sans: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, sans-serif;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    background-color: #101214;
+    color: #F4EDE1;
+    font-family: var(--font-sans);
+  }
+
+  body {
+    overflow-x: hidden;
+    min-height: 100vh;
+  }
+
+  button:not(:disabled),
+  a[href] {
+    cursor: pointer;
+  }
+
+  :focus-visible {
+    outline: 2px solid #F2B15B;
+    outline-offset: 2px;
+  }
+}
+
+.font-editorial {
+  font-family: var(--font-serif-en), var(--font-serif-dev);
+}
+
+.font-devanagari {
+  font-family: var(--font-serif-dev), var(--font-serif-en);
+}
+
+.font-reading-mr,
+.font-reading-hi {
+  font-family: var(--font-serif-dev), var(--font-serif-en);
+  line-height: 1.95;
+  letter-spacing: 0.005em;
+}
+
+.font-reading-en {
+  font-family: var(--font-serif-en), var(--font-serif-dev);
+  line-height: 1.82;
+}
+
+.paper-grain {
+  background-color: #F4EDE1;
+  background-image: radial-gradient(rgba(28, 25, 23, 0.035) 1px, transparent 0);
+  background-size: 22px 22px;
+}
+
+.film-grain {
+  pointer-events: none;
+  background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.82' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='0.045'/%3E%3C/svg%3E");
+}
+
+.drop-cap-en::first-letter {
+  font-family: var(--font-serif-en);
+  float: left;
+  font-size: 3.6rem;
+  line-height: 0.84;
+  padding-right: 0.65rem;
+  padding-top: 0.25rem;
+  color: #1C1917;
+  font-weight: 600;
+}
+
+.prose-text-balance {
+  text-wrap: balance;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}

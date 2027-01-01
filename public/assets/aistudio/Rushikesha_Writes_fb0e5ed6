@@ -1,0 +1,846 @@
+﻿Absolutely. Since we're building from scratch, I would treat the following as the master product and development specification for Rushikesha Writes.
+You can give this document directly to Google AI Studio, Claude, Cursor or another AI coding agent. It describes not just the appearance, but also the interactions, architecture, content management, animations, performance and expected final quality.
+The goal is to prevent AI from generating another ordinary portfolio template with a motorcycle background. We want an immersive, original digital experience.
+Introducing ऋह (RUH)
+A World Beyond Words
+ऋह is a personal creative universe created and curated by ऋऋ.
+It is an online home for creative expression — bringing together literature, stories, thoughts, opinions, personal experiences, sketches, drawings, photography and everything else that deserves to be expressed.
+ऋह is not intended to be a conventional portfolio or just another blog. It is a place where creativity takes different forms and where every creation has the freedom to communicate in its own way.
+The experience should inspire four feelings: curiosity, emotion, wonder and thought-provoking reflection. Visitors should be able to pause, explore, connect with an idea, admire an artwork, question a perspective or discover a story worth remembering.
+The platform welcomes audiences in English, Marathi and Hindi, with English as the default interface language and the freedom for visitors to choose their preferred language.
+Its visual identity is cinematic, artistic and immersive, with a motorcycle journey serving as a metaphor for exploring the many destinations of creativity.
+The central philosophy is simple:
+Let the art speak. Let the stories travel. Let the thoughts live.
+ऋह is the creative universe.
+ऋऋ is the signature behind it.
+ऋह — A World Beyond Words.
+________________
+Important Note About Reference Images
+All images included in this document are visual references to communicate the intended design, atmosphere, style, composition and experience. They are not mandatory assets and should not be copied or reused directly.
+Use them as inspiration to generate original, high-quality visuals of a similar type and aesthetic, while maintaining the creative identity, visual consistency and overall direction of ऋह (RUH).
+Feel free to recreate the scenes, environments, lighting, moods and compositions with original AI-generated imagery. The final visuals should capture the same creative intent, not necessarily reproduce the exact reference images.
+Priority: Original visuals, consistent artistic direction and copyright-conscious asset selection.
+
+
+
+
+RUSHIKESHA WRITES
+MASTER WEBSITE DEVELOPMENT SPECIFICATION · VERSION 1.0
+Honda CB550 Friday. Una bellissima café racer dalla Polonia - Motospia
+Kozhikode to Bandipur - Verified Bike Trip Itinerary | MileMarked
+Ladakh Emerges as Premier Destination for Adventure Motorcycle Tourism
+Zutra Cinematic — Astro 6 Portfolio Template for Visual Creators | Astro
+16
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
+Project identity
+* Name: ऋषिकेशा WRITES
+* Monogram: ऋऋ
+* Tagline: Every road has a story.
+* Concept: An immersive motorcycle journey through the creative universe of a writer, thinker, artist and experience sharer.
+* Languages: Marathi and English.
+* Primary purpose: Personal creative identity, publishing platform and professional portfolio.
+* Deployment: Cloudflare.
+* Build approach: From scratch, independent of the existing website implementation.
+PART 1 — THE MASTER PROMPT
+The following is the main specification. It is written as an instruction to an AI website-building agent.
+PROJECT: RUSHIKESHA WRITES
+Build an immersive cinematic personal creative website from scratch.
+1. PROJECT VISION
+Build a premium, highly interactive, cinematic personal website called ऋषिकेशा WRITES.
+This website represents an individual's creative universe, containing:
+* Marathi stories, fiction and literary writing.
+* English articles, blogs and opinions.
+* Personal experiences, observations and reflections.
+* Pencil sketches, drawings and artistic experiments.
+* Photography and captured moments.
+The website must NOT resemble a conventional portfolio, blog template, generic personal website or travel website.
+Its central concept is an immersive motorcycle journey across India. The visitor explores different creative destinations by interacting with a custom motorcycle and travelling through cinematic Indian landscapes.
+The motorcycle represents the creator's journey through life, thoughts and imagination. Each destination represents a different creative discipline.
+The experience should feel like an award-winning digital storytelling experience developed by a premium creative technology studio.
+2. BRAND IDENTITY
+Brand: ऋषिकेशा WRITES
+Monogram: ऋऋ
+Tagline: Every road has a story.
+Supporting statement:
+"Some journeys are travelled. Some are imagined. Some are written."
+Brand personality:
+* Thoughtful.
+* Artistic.
+* Curious.
+* Adventurous.
+* Intellectual.
+* Personal.
+* Cinematic.
+* Contemporary but rooted in Indian identity.
+The design must combine Indian landscapes, premium cinematic visuals, editorial typography and sophisticated interactive technology.
+3. VISUAL DESIGN SYSTEM
+Use a cinematic Indian landscape aesthetic.
+Primary colour palette:
+* Asphalt charcoal: #15171A
+* Deep black: #101214
+* Warm headlight amber: #F2B15B
+* Sahyadri forest green: #1E2B28
+* Deccan terracotta: #A8553A
+* Ladakh twilight indigo: #1B2338
+* Reading paper ivory: #F4EDE1
+Typography:
+* Marathi: Noto Serif Devanagari for literary content.
+* English headings: Lora or a comparable elegant editorial serif.
+* UI: Inter or a similar modern sans-serif.
+Use large expressive headings, carefully balanced whitespace, subtle grain textures, atmospheric lighting and sophisticated transitions.
+Avoid excessive gradients, generic glassmorphism, cartoon graphics, childish illustrations and unnecessary decorative elements.
+4. CUSTOM MOTORCYCLE DESIGN
+Create an original, recognizable custom motorcycle.
+It should have:
+* Matte charcoal-black body.
+* Antique bronze and brass detailing.
+* Large circular amber headlamp.
+* Custom fuel tank with the ऋऋ monogram.
+* Vintage-inspired mechanical elements.
+* Leather saddlebag containing a journal and pencil.
+* Premium classic cruiser proportions.
+Do not simply copy an existing production motorcycle.
+The motorcycle should be modelled or constructed using optimized 3D geometry, with appropriate textures and lighting.
+The same motorcycle must retain consistent proportions, colours and visual identity throughout all scenes.
+5. HOMEPAGE — GARAGE AND IGNITION
+The opening screen should show a dark, cinematic rustic Indian garage or courtyard at dawn.
+The custom motorcycle is parked in the centre.
+Additional environmental details:
+* Warm ambient lighting.
+* Subtle atmospheric dust.
+* Leather journal and pencil.
+* Workshop details.
+* Soft morning mist.
+* Monogram subtly visible on the motorcycle.
+Display:
+ऋषिकेशा WRITES
+"Every road has a story."
+Primary CTA: START YOUR JOURNEY
+Secondary CTA: EXPLORE DIRECTLY
+Interaction sequence:
+1. Visitor clicks Start Your Journey.
+2. Motorcycle dashboard illuminates.
+3. Headlight switches on with a subtle lens flare.
+4. Engine animation and visual vibration begin.
+5. Garage doors open.
+6. Camera smoothly transitions behind the motorcycle.
+7. The motorcycle moves onto the road.
+8. Destination navigation becomes available.
+Do not autoplay sound. Sound, if implemented, must be optional and muted by default.
+Always provide an option to skip the introduction.
+6. MAIN JOURNEY AND LANDSCAPES
+Create three major cinematic landscape environments.
+A. WESTERN GHATS — SAHYADRI
+Visuals:
+* Winding mountain roads.
+* Lush forest-green hills.
+* Monsoon atmosphere.
+* Rolling mist.
+* Wet asphalt.
+* Subtle rain particles.
+* Warm roadside tea stall.
+* Cinematic depth and lighting.
+B. DECCAN PLATEAU — OPEN HIGHWAY
+Visuals:
+* Long Indian highways.
+* Golden-hour sunset.
+* Terracotta and amber sky.
+* Roadside milestones.
+* Distant trees and wind turbines.
+* Open landscape.
+* Subtle motion blur and road movement.
+C. LEH–LADAKH — HIGH MOUNTAIN PASS
+Visuals:
+* Dramatic Himalayan mountains.
+* Rocky winding roads.
+* Snow-dusted peaks.
+* Indigo twilight.
+* Starry skies.
+* Fluttering prayer flags.
+* Cinematic mountain viewpoints.
+Transitions between these environments should be smooth, with atmospheric fog, changing lighting, camera movement and environmental transitions.
+Do not make the environment look like a video game. Aim for cinematic realism.
+7. FIVE CREATIVE DESTINATIONS
+The journey must contain five distinct destinations.
+DESTINATION 01: कथा घाट
+Category: Marathi Stories and Fiction.
+Content:
+* Marathi short stories.
+* Fiction.
+* Novels and serialised writing.
+* Pratilipi publications.
+* Literary experiments.
+Visual landmark:
+A roadside tea stall with a wooden table, lantern and open journal.
+DESTINATION 02: विचार चौक
+Category: English Articles and Blogs.
+Content:
+* Articles.
+* Opinions.
+* Technology.
+* Society.
+* Observations.
+* Personal viewpoints.
+* Informative writing.
+Visual landmark:
+A vintage Indian newspaper kiosk with newspapers and typewriter details.
+DESTINATION 03: अनुभव मार्ग
+Category: Personal Experiences.
+Content:
+* Personal experiences.
+* Life lessons.
+* Travel experiences.
+* Reflections.
+* Memories.
+* Observations about people and society.
+Visual landmark:
+A warm roadside café with a diary, tea cup and rainy window.
+DESTINATION 04: रेखांचित्र
+Category: Sketches and Drawings.
+Content:
+* Pencil sketches.
+* Charcoal drawings.
+* Hand-drawn illustrations.
+* Artistic experiments.
+Visual landmark:
+An artist's studio with drawing boards, pencils and sketchbooks.
+DESTINATION 05: क्षणचित्र
+Category: Photography.
+Content:
+* Landscape photographs.
+* Travel photography.
+* Everyday moments.
+* Interesting visual observations.
+Visual landmark:
+A scenic mountain viewpoint and photographic display wall.
+Each destination must be individually selectable and must have its own unique visual identity.
+8. INTERACTIVE NAVIGATION
+The website must offer a genuinely interactive experience.
+Persistent interface:
+* ऋऋ brand logo.
+* Marathi / English language switch.
+* Destination navigation.
+* Current destination indicator.
+* Home button.
+* Skip Journey option.
+* Direct content index.
+Visitors must be able to:
+1. Start the motorcycle journey.
+2. Explore the road.
+3. Stop at a destination.
+4. Enter the destination.
+5. Browse its content.
+6. Return to the motorcycle journey.
+7. Choose another destination.
+Do not force visitors to travel through every destination sequentially.
+Allow direct destination selection at any time.
+The navigation must also work using keyboard controls and mobile touch interaction.
+9. CONTENT EXPERIENCE
+The cinematic journey is the discovery interface. Actual content pages should use a calm, readable editorial design.
+ARTICLE AND STORY PAGES:
+Each article must support:
+* Unique title.
+* Subtitle.
+* Original language.
+* Category.
+* Publication date.
+* Cover image.
+* Article content.
+* Reading time.
+* Share functionality.
+* Copy-link functionality.
+* Previous and next article.
+* Related articles.
+Use large readable typography and an appropriately narrow reading column.
+MARATHI AND ENGLISH:
+Support both languages natively.
+Do not automatically translate original articles.
+Allow visitors to filter content by language.
+Maintain correct Devanagari rendering and Unicode support.
+SKETCH GALLERY:
+* Responsive artwork grid.
+* Large image previews.
+* Full-screen viewing.
+* Captions.
+* Optional descriptions.
+* Previous and next image navigation.
+PHOTOGRAPHY GALLERY:
+* Masonry or editorial grid layout.
+* Full-screen viewing.
+* Image captions.
+* Optional location and date.
+* Responsive image loading.
+10. ABOUT THE CREATOR
+Include an editorial section called:
+"A Little About the Rider"
+This should introduce the person behind the website.
+Include:
+* A short biography.
+* Creative interests.
+* Writing philosophy.
+* Personal observations.
+* Artistic interests.
+* Social links.
+Avoid generic resume language.
+Make the section warm, authentic and personal.
+11. THE FINAL DESTINATION — BASECAMP
+The journey ends at a scenic mountain viewpoint.
+The motorcycle is parked beside a milestone and a small signboard.
+Display:
+"The journey doesn't end here."
+Provide:
+* LinkedIn profile link.
+* Pratilipi profile link.
+* Contact information.
+* Email link.
+* Latest publications.
+* Optional contact message form.
+The final section should feel like a personal invitation to connect.
+12. LATEST PUBLICATIONS
+The homepage must contain a section called:
+"The Rider's Journal — Latest Entries"
+Display the three most recently published items from all categories.
+Each item should show:
+* Cover image or thumbnail.
+* Title.
+* Category.
+* Language.
+* Date.
+* Short description.
+* Reading or viewing link.
+This section must be accessible without entering the cinematic journey.
+13. CONTENT MANAGEMENT
+Create a simple and maintainable content architecture.
+Do not hardcode every article directly into the homepage.
+Use structured content files initially, preferably JSON or Markdown with a consistent schema.
+Each content item should support:
+* Unique ID.
+* URL slug.
+* Title.
+* Subtitle.
+* Language.
+* Category.
+* Publication date.
+* Cover image.
+* Body content or image reference.
+* Description.
+* Publication status.
+* Featured status.
+Support draft and published states.
+Adding a new article should not require modifying the core navigation or animation code.
+Prepare the architecture so a future lightweight content management interface can be introduced.
+14. TECHNICAL STACK
+Preferred technologies:
+* HTML5.
+* CSS3.
+* Modern JavaScript ES modules.
+* Three.js for 3D scenes.
+* GSAP and ScrollTrigger for animation orchestration.
+* JSON or Markdown for structured content.
+* Cloudflare for hosting and deployment.
+Use a modular architecture.
+Separate:
+* Homepage.
+* 3D scene management.
+* Motorcycle logic.
+* Destination navigation.
+* Content rendering.
+* Language handling.
+* Gallery rendering.
+* Styling.
+* Asset management.
+Use optimized geometry and compressed textures.
+Avoid unnecessary third-party dependencies.
+Do not introduce a database unless a clear requirement arises.
+15. PERFORMANCE AND ACCESSIBILITY
+This website must be visually ambitious but technically responsible.
+Requirements:
+* Mobile-first responsive design.
+* Desktop cinematic experience.
+* Lightweight mobile alternative.
+* Lazy loading of images.
+* Optimized 3D assets.
+* Smooth transitions.
+* Keyboard accessibility.
+* Reduced-motion support.
+* No compulsory audio.
+* No blocking animations.
+* Readable text at all screen sizes.
+* Appropriate contrast.
+* Graceful fallback if WebGL is unavailable.
+A visitor must always be able to access the actual writing and artwork, even if the 3D experience cannot load.
+16. SEO AND LINKEDIN READINESS
+Implement:
+* Search engine friendly page titles.
+* Unique meta descriptions.
+* Canonical URLs.
+* Open Graph metadata.
+* Social sharing images.
+* Sitemap.
+* Robots.txt.
+* Structured data for articles where appropriate.
+* Descriptive image alt text.
+* Individual shareable article URLs.
+The site should communicate creativity, independent product-building ability, storytelling and technical initiative.
+17. DESIGN AND DEVELOPMENT QUALITY
+Do not generate a generic template.
+Do not use random stock photos as the final motorcycle or as substitutes for the actual creative work.
+Do not use placeholder articles in the final published website.
+Do not display developer instructions to visitors.
+Do not create fake social links.
+All navigation must work.
+All buttons must have real functionality.
+The motorcycle must look consistent across scenes.
+The visual experience must be cohesive from beginning to end.
+18. IMPLEMENTATION INSTRUCTIONS
+Build the website incrementally.
+First produce:
+1. Complete project architecture.
+2. Design system.
+3. Homepage garage.
+4. Custom motorcycle.
+5. Working ignition interaction.
+6. First road scene.
+Then proceed with:
+7. Landscape environments.
+8. Destination navigation.
+9. Content pages.
+10. Galleries.
+11. About and contact sections.
+12. Performance and accessibility.
+13. SEO.
+14. Final testing and deployment.
+Do not attempt to generate the entire project as one unverified code dump.
+Create complete, functional files.
+Maintain a consistent architecture and ensure that all previously completed functionality continues working.
+Before claiming completion, test the actual application and verify navigation, animations, mobile responsiveness and content access.
+FINAL CREATIVE OBJECTIVE
+When someone visits Rushikesha Writes, the reaction should be:
+"I came here to read something, but I ended up exploring an entire creative universe."
+The experience should be memorable, original, immersive, sophisticated, fast and genuinely useful.
+It must feel like a personal digital world, not a template.
+PART 2 — Additional instructions that will improve the AI output
+The master prompt describes what to build. These additional requirements help ensure the AI produces a technically sound result.
+A. The interaction should be cinematic, not gimmicky
+Gear.Club Unlimited 2 - Ultimate Edition
+Gambar Jalan Pegunungan Berkabut Berkelok-kelok Melewati Hutan Lebat Membelah Kabut | Fotografi JPG Unduhan Gratis - Pikbest
+How to Stay Safe on the Road: A Guide for the Modern Motorcycle Rider
+12
+Specify the following:
+* Camera follows the motorcycle rather than moving randomly.
+* The motorcycle stays visually consistent.
+* Headlight illumination changes the immediate environment.
+* Environmental fog should transition gradually.
+* Roadside landmarks should be visible before reaching each destination.
+* Visitors should be able to stop, enter and return.
+* Transitions should be smooth but not excessively long.
+B. Recommended URL architecture
+The website should support direct navigation and sharing.
+URL
+	Purpose
+	/
+	Main journey
+	/stories/
+	Marathi stories
+	/articles/
+	English articles
+	/experiences/
+	Personal experiences
+	/sketches/
+	Art gallery
+	/photography/
+	Photography gallery
+	/about/
+	About the creator
+	/stories/article-name/
+	Individual story
+	/articles/article-name/
+	Individual article
+	The visitor should be able to open a specific article from LinkedIn without first starting the motorcycle.
+C. Do not let AI over-engineer the project
+I recommend this distinction:
+Build now
+	Build later
+	Interactive 3D garage
+	Full 3D world simulation
+	Custom motorcycle
+	Complex vehicle physics
+	Three environments
+	Additional Indian regions
+	Five content destinations
+	User accounts
+	JSON-based content
+	Full CMS dashboard
+	Article sharing
+	Comments and social network
+	Responsive galleries
+	Advanced image editing
+	This keeps the project achievable without sacrificing its creative ambition.
+PART 3 — Development execution plan
+Build sequence
+Recommended milestone order
+01
+Foundation and brand
+Project setup, typography, colours, navigation shell.
+02
+Garage and motorcycle
+Custom motorcycle, lighting, ignition, door opening.
+03
+Cinematic road
+Camera, road, Sahyadri, Deccan and Ladakh.
+04
+Five destinations
+Landmarks, destination entry and return navigation.
+05
+Publication engine
+Articles, stories, language filters and URLs.
+06
+Art and photography
+Galleries, full-screen viewers and captions.
+07
+Personal identity
+About, latest entries, contact and social links.
+08
+Production launch
+Mobile, SEO, performance, testing and Cloudflare.
+PART 4 — My recommendation on how to use this specification
+Use the master prompt with an AI coding environment that can create and edit project files, run the application and inspect the output.
+My preferred workflow:
+1. Ask the AI to create the project architecture and design system.
+2. Ask it to implement the garage and motorcycle first.
+3. Run and inspect that experience before proceeding.
+4. Approve each milestone before allowing it to build the next.
+5. Test the final application locally before Cloudflare deployment.
+One critical instruction: Ask the AI to create a visually convincing custom motorcycle and environment, not merely place a motorcycle photograph behind a webpage. That distinction will determine whether the experience feels premium or ordinary.
+The final vision
+Himalayan 440 Price, Launch & Strategy – Royal Enfield's Bold ADV Move (2026) – MotoARZT store
+motoarzt.com
+ऋषिकेशा WRITES
+Every road has a story. Every thought has a destination.
+This is the creative direction I would preserve throughout development. The website should be artistic enough to represent your personality, polished enough for LinkedIn recruiters, and technically structured enough to grow with your writing for years.
+________________
+
+
+Brand Identity Brief — ऋह (RUH)
+1. Brand Name
+Primary brand name: ऋह
+English brand rendering: RUH
+Brand type: Independent literary and creative universe.
+ऋह is an original, intentionally invented brand identity. It is not intended to be a conventional transliteration or spelling of the Urdu-derived word Ruh.
+The name should be treated as a distinctive creative symbol rather than a personal name, blog title or conventional publication label.
+Do not rename it, expand it into another word, or replace it with alternatives.
+2. Brand Philosophy
+ऋह represents a world of expression beyond conventional boundaries.
+It brings together:
+* Marathi literature, stories and fiction.
+* English articles, opinions and observations.
+* Personal experiences, reflections and travel.
+* Sketches, drawings and artistic experiments.
+* Photography and captured moments.
+* Future creative forms that may not yet exist.
+The creator is the founder and storyteller, but the creative universe should not feel self-centred.
+The brand should invite visitors to explore, read, discover and interpret.
+3. Brand Positioning
+ऋह — A World Beyond Words
+Supporting tagline:
+Stories, thoughts, experiences and everything in between.
+Marathi supporting line:
+शब्दांच्या पलीकडचं विश्व.
+The brand should communicate:
+* Literary depth.
+* Creative freedom.
+* Curiosity and discovery.
+* Cultural roots with a contemporary perspective.
+* Imagination and individuality.
+4. Logo and Visual Identity
+Create a distinctive typographic identity around the Devanagari characters ऋह.
+Requirements:
+* ऋह must be the primary logo.
+* RUH may appear as a secondary English rendering.
+* Use custom-feeling, elegant Devanagari typography.
+* Preserve the correct Devanagari character forms.
+* Explore softer letterforms and thoughtful spacing to balance the unusual name.
+* Consider a subtle connecting visual element between ऋ and ह.
+* The logo must work in large hero displays, navigation, favicon, social media and small mobile screens.
+* Avoid generic corporate logos, excessive symbols and unnecessary decorative elements.
+Do not modify the spelling of ऋह.
+5. Visual Direction
+The website should feel like a premium independent literary publication combined with an immersive cinematic journey.
+Visual palette:
+* Asphalt charcoal: #15171A
+* Deep black: #101214
+* Antique amber: #F2B15B
+* Reading ivory: #F4EDE1
+* Forest green: #1E2B28
+* Deccan terracotta: #A8553A
+* Ladakh indigo: #1B2338
+Typography:
+* Marathi: Noto Serif Devanagari.
+* English editorial headings: Lora or equivalent.
+* Interface: Inter or equivalent.
+6. Brand Experience
+The homepage introduces ऋह as an immersive creative universe.
+A custom matte-black motorcycle with antique bronze detailing, an amber headlight and ऋह monogram on its fuel tank acts as the storytelling device.
+The motorcycle represents a journey through creativity, imagination and experiences.
+It must not become the brand's primary identity or overpower the writing and artwork.
+Visitors explore five creative destinations:
+1. कथा घाट — Marathi stories and fiction.
+2. विचार चौक — English articles and opinions.
+3. अनुभव मार्ग — Personal experiences and reflections.
+4. रेखांचित्र — Sketches and drawings.
+5. क्षणचित्र — Photography and visual stories.
+The website must support Marathi and English equally.
+The cinematic journey should lead into calm, elegant reading and gallery experiences.
+7. Brand Usage Rules
+Always display the brand as:
+ऋह
+Optional English rendering:
+RUH
+Approved brand presentation:
+ऋह — A World Beyond Words
+Avoid:
+* ऋह Writes
+* ऋह Blog
+* ऋह Personal Portfolio
+* Generic creator portfolio styling
+* Replacing the brand with the creator's personal name
+* Treating the website as exclusively a writing platform
+The creator's introduction should be present but secondary to the creative work.
+8. Long-Term Brand Vision
+ऋह should be capable of growing into:
+* An independent literary publication.
+* A bilingual storytelling platform.
+* An art and photography collection.
+* A personal creative archive.
+* A platform for collaborations and guest contributions.
+* Future digital creative experiences.
+Build the brand so that its identity remains relevant even if the creator's interests and creative formats evolve.
+Final brand decision: ऋह (RUH).
+This is the identity to use consistently across the website, logo, navigation, content pages, metadata, social sharing and future creative extensions.
+________________
+
+
+9. Creator Identity and Signature
+The creator's personal identity is distinct from the publication's brand.
+Publication / Website: ऋह (RUH)
+Creator's signature: ऋऋ
+ऋह is the creative universe. ऋऋ is the personal signature of its creator.
+The signature ऋऋ must be treated as an independent monogram, not an alternative spelling or logo for ऋह.
+Usage of ऋऋ
+* Creator's signature on published stories and articles.
+* Subtle watermark on original sketches and artwork.
+* Signature on photography collections where appropriate.
+* Creator introduction and About section.
+* Motorcycle journal, personal notebook and selected visual details.
+* Footer credit: "Created & Curated by ऋऋ".
+Visual relationship
+* ऋह should be the dominant publication identity.
+* ऋऋ should feel more personal, handwritten, intimate and artistic.
+* Both should use compatible typography and colours without looking identical.
+* Never replace the ऋह website logo with ऋऋ.
+* Never use ऋह as the creator's signature.
+Recommended creator credit
+"An independent creative universe by ऋऋ."
+Marathi alternative:
+"ऋऋ यांची एक स्वतंत्र सर्जनशील दुनिया."
+The distinction must remain consistent throughout the website, content system, logo applications, metadata and future branding.
+________________
+
+
+Brand Identity & Experience Brief — ऋह (RUH)
+1. Brand Identity
+Primary brand: ऋह
+English rendering: RUH
+Brand positioning: An independent literary and creative universe.
+ऋह is an original, intentionally invented brand identity. It is not intended as a conventional transliteration or spelling of the Urdu-derived word Ruh.
+Primary tagline: A World Beyond Words.
+Supporting line: Stories, thoughts, experiences and everything in between.
+Marathi supporting line: शब्दांच्या पलीकडचं विश्व.
+The brand brings together:
+* Marathi literature, stories and fiction.
+* English articles, opinions and observations.
+* Hindi literary and creative works.
+* Personal experiences, reflections and travel.
+* Sketches, drawings and artistic experiments.
+* Photography and captured moments.
+* Future creative formats and collaborations.
+The creator is the founder and storyteller, but the creative universe should not feel self-centred. Visitors should feel invited to explore, read, discover and interpret.
+2. Creator Identity and Signature
+The creator's personal identity is distinct from the publication.
+Website / Publication: ऋह (RUH)
+Creator's signature: ऋऋ
+ऋह is the creative universe. ऋऋ is the personal signature of its creator.
+Use ऋऋ for:
+* Signature on original stories and articles.
+* Subtle watermark on sketches and artwork.
+* Photography collections where appropriate.
+* Creator introduction and About section.
+* Personal journal and selected visual details.
+* Footer credit: Created & Curated by ऋऋ.
+Never use ऋऋ as an alternative spelling or replacement for ऋह.
+ऋह remains the dominant publication identity. ऋऋ remains the personal creator mark.
+3. Three-Language Audience Strategy
+ऋह is intended for visitors who speak Marathi, Hindi and English.
+The website must support all three languages throughout its interface and visitor experience.
+Default language: English.
+When a visitor first opens the website:
+* Load the complete interface in English.
+* Display a clear and accessible language selector.
+* Do not automatically switch languages based on browser settings or geographical location.
+* Do not force a language selection before visitors can explore the website.
+Available language choices:
+1. English
+2. मराठी
+3. हिन्दी
+Language selector
+Place the language selector prominently in the main navigation.
+Suggested presentation:
+EN | मराठी | हिन्दी
+The active language should be visually identifiable.
+When a visitor changes language:
+* Update navigation labels.
+* Update buttons, menus and interface text.
+* Update headings, descriptions and category labels.
+* Update system messages, form labels and other interface elements.
+* Keep the selected language consistent across all pages.
+* Avoid unnecessary page reloads where practical.
+Remember visitor preference
+Once a visitor selects Marathi or Hindi:
+* Remember the selection using browser-side persistent storage.
+* Apply the selected language on subsequent visits.
+* Keep the preference when navigating between pages.
+* Allow visitors to switch languages at any time.
+* Provide a clear way to return to English.
+If no preference has been saved, always use English.
+Original content language rules
+The language of the interface and the language of an individual creative work are separate.
+For example:
+* An English-speaking visitor must be able to explore a Marathi story.
+* A Marathi-speaking visitor must be able to discover an English article.
+* A Hindi-speaking visitor must be able to view photography and sketches created with English captions.
+Never automatically translate original literary works, poems, stories, articles or personal writing.
+Preserve the author's original language, wording, tone, formatting and cultural expression.
+Only show translated versions when an actual translated version has been created and published.
+Every publication should carry a clear language indicator, such as मराठी, हिन्दी or English.
+Where translations exist, provide a simple language-version switch.
+The language preference should influence interface presentation and discovery, not silently alter the original creative work.
+Content discovery across languages
+Visitors should be able to:
+* Browse all published content regardless of language.
+* Filter content by Marathi, Hindi or English.
+* Search titles and descriptions across supported languages.
+* Identify the original language of each publication.
+* Access available translations without confusing them with the original.
+The latest publications section should be capable of displaying content from all three languages.
+4. Logo and Visual Identity
+Create a distinctive typographic identity around the Devanagari characters ऋह.
+Requirements:
+* ऋह must be the primary logo.
+* RUH may appear as a secondary English rendering.
+* Preserve the correct Devanagari character forms.
+* Use elegant, carefully spaced typography.
+* Explore softer letterforms and a subtle connecting visual element.
+* Ensure the logo works in navigation, hero displays, favicon and social media.
+* Keep ऋऋ as a separate creator monogram.
+Avoid generic corporate logos and excessive decoration.
+5. Visual Direction
+The website should feel like a premium independent literary publication combined with an immersive cinematic journey.
+Colour palette:
+* Asphalt charcoal: #15171A
+* Deep black: #101214
+* Antique amber: #F2B15B
+* Reading ivory: #F4EDE1
+* Forest green: #1E2B28
+* Deccan terracotta: #A8553A
+* Ladakh indigo: #1B2338
+Typography:
+* Marathi and Hindi: Noto Serif Devanagari.
+* English editorial headings: Lora or equivalent.
+* Interface: Inter or equivalent.
+Ensure correct rendering of Devanagari characters, conjuncts, vowel signs and punctuation across supported devices.
+6. Cinematic Website Experience
+The homepage introduces ऋह as an immersive creative universe.
+A custom matte-black motorcycle with antique bronze detailing, an amber headlight and the ऋह monogram on its fuel tank acts as the storytelling device.
+The motorcycle represents a journey through creativity, imagination and experiences.
+It must not overpower the writing and artwork.
+Five creative destinations:
+1. कथा घाट — Marathi stories and fiction.
+2. विचार चौक — Articles, opinions and ideas.
+3. अनुभव मार्ग — Personal experiences and reflections.
+4. रेखांचित्र — Sketches and drawings.
+5. क्षणचित्र — Photography and visual stories.
+These destinations must be accessible regardless of the visitor's selected interface language.
+Their navigation labels and descriptions should have professionally written English, Marathi and Hindi versions.
+The website must not force visitors to follow the motorcycle journey sequentially. Direct navigation must always be available.
+7. Reading and Gallery Experience
+Once visitors enter a destination, prioritise readability and content.
+Support:
+* Long-form articles and stories.
+* Native Marathi, Hindi and English typography.
+* Responsive reading layouts.
+* Sketch galleries and full-screen viewing.
+* Photography galleries.
+* Captions, dates and descriptions.
+* Shareable URLs for individual publications.
+* Language-version switching where translations exist.
+Every individual publication should be accessible through a direct URL without requiring visitors to start the cinematic introduction.
+8. Technical and Accessibility Requirements
+Build the website with a language architecture that supports future expansion.
+Use:
+* A central translation dictionary for interface labels.
+* Structured content metadata for original language and available translations.
+* Consistent language state across routes.
+* Persistent browser-side language preference.
+* Proper HTML language attributes.
+* Language-specific page metadata and SEO.
+* Correct Unicode and Devanagari font rendering.
+* Keyboard-accessible language selection.
+* Mobile-friendly navigation.
+* Readable text sizes and adequate contrast.
+Do not hardcode interface text throughout individual page components.
+A new translation should be manageable without rebuilding the website.
+Where appropriate, support language-specific URLs or SEO metadata for translated publications.
+Do not invent translations for unpublished content.
+9. Brand Usage Rules
+Always display the publication brand as:
+ऋह
+Optional English rendering:
+RUH
+Approved brand presentation:
+ऋह — A World Beyond Words
+Creator signature:
+ऋऋ
+Creator credit:
+Created & Curated by ऋऋ.
+Avoid:
+* ऋह Writes
+* ऋह Blog
+* ऋह Personal Portfolio
+* Replacing ऋह with ऋऋ.
+* Treating the website as exclusively a writing platform.
+* Automatically translating original creative works.
+10. Long-Term Brand Vision
+ऋह should be capable of growing into:
+* An independent multilingual literary publication.
+* A Marathi, Hindi and English storytelling platform.
+* An art and photography collection.
+* A personal creative archive.
+* A platform for collaborations and guest contributions.
+* Future digital creative experiences.
+The brand must remain relevant even as its creator's interests and creative formats evolve.
+Final identity: ऋह (RUH).
+Creator signature: ऋऋ.
+Default interface language: English.
+Supported visitor languages: English, Marathi and Hindi.
+All three languages must be first-class experiences, with English as the initial default and visitor preference respected thereafter.
