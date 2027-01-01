@@ -1,0 +1,6 @@
+{
+  "name": "ऋह (RUH)",
+  "description": "A World Beyond Words — An independent multilingual literary, art, and photography universe by ऋऋ.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
